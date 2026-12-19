@@ -1,0 +1,35 @@
+{
+  "title": "Open Discovery 2e L4 教师手册拆解",
+  "pages": [
+    {
+      "id": "index",
+      "title": "总览",
+      "file": "content/index.md"
+    },
+    {
+      "id": "reading",
+      "title": "Reading 阅读",
+      "file": "content/reading.md"
+    },
+    {
+      "id": "writing",
+      "title": "Writing 写作",
+      "file": "content/writing.md"
+    },
+    {
+      "id": "listening",
+      "title": "Listening 听力",
+      "file": "content/listening.md"
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar 语法",
+      "file": "content/grammar.md"
+    },
+    {
+      "id": "source-notes",
+      "title": "来源说明",
+      "file": "content/source-notes.md"
+    }
+  ]
+}

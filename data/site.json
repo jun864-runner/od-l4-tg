@@ -1,0 +1,40 @@
+{
+  "title": "Open Discovery 2e L4 教师手册拆解",
+  "subtitle": "OD2e Level 4 Teacher Guide · 9-10岁（过渡段）",
+  "description": "OD 教师手册 Reading/Writing/Listening/Grammar 课堂用语拆解（引导语/形成性评价/纠错重试）。",
+  "footer": "基于本地教师手册可提取文本抽样整理；原始 PDF 仅本地保留。",
+  "color": "#d96b6b",
+  "defaultPage": "index",
+  "pages": [
+    {
+      "id": "index",
+      "title": "总览",
+      "file": "content/index.md"
+    },
+    {
+      "id": "reading",
+      "title": "Reading 阅读",
+      "file": "content/reading.md"
+    },
+    {
+      "id": "writing",
+      "title": "Writing 写作",
+      "file": "content/writing.md"
+    },
+    {
+      "id": "listening",
+      "title": "Listening 听力",
+      "file": "content/listening.md"
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar 语法",
+      "file": "content/grammar.md"
+    },
+    {
+      "id": "source-notes",
+      "title": "来源说明",
+      "file": "content/source-notes.md"
+    }
+  ]
+}
